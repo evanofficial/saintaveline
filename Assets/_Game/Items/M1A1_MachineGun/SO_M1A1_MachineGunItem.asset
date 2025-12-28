@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15a254b06fbdf4f60b0cd09c92949370, type: 3}
+  m_Name: SO_M1A1_MachineGunItem
+  m_EditorClassIdentifier: Assembly-CSharp::M1A1_MachineGunItemData
+  ItemName: M1A1
+  DamageScore: 5
+  prefab: {fileID: 1063816135455577480, guid: 6423a9106e633b449a5ed0688557f3a4, type: 3}
+  TargetCollisionLayers:
+    serializedVersion: 2
+    m_Bits: 448
+  EquippedPosition: {x: 0, y: 0, z: 0}
+  EquippedRotation: {x: 0, y: 0, z: 0}
+  Interactions: []
+  Equippable: 1
+  Storable: 1
+  Thumbnail: {fileID: 0}
+  RecoilDuration: 0
+  HoldDuration: 0
+  ReturnDuration: 0
+  FireRange: 0
+  FirePoint: {x: 0, y: 0, z: 0}
+  AudioSourcePrefab: {fileID: 0}
+  FireSound: {fileID: 0}
+  AudioRange: 0

@@ -40,10 +40,17 @@ public class CharacterEntity : GameEntity
     {
         foreach (var itemObj in _initialInventory)
         {
-            GameObject newItem = Instantiate(itemObj);
-            var item = newItem.GetComponent<ItemEntity>();
-            item.Initialize();
-            this.AddItemToInventory(item);
+            try
+            {
+                GameObject newItem = Instantiate(itemObj);
+                var item = newItem.GetComponent<ItemEntity>();
+                item.Initialize();
+                this.AddItemToInventory(item);
+            }
+            catch (Exception e)
+            {
+                Debug.LogError($"CharacterEntity.Awake: Failed to add initial inventory item '{itemObj.name}' to character '{name}': {e}");
+            }
         }
 
         if (_equippedItemIndex != null)

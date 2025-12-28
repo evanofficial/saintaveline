@@ -4,6 +4,7 @@ using System.Reflection;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using NUnit.Framework;
 
 
 [AttributeUsage(AttributeTargets.Method, Inherited = false)]
@@ -184,6 +185,16 @@ public class ItemEntity : GameEntity, ItemInteractable
 
     public void OnRemovePhysics()
     {
+        if (_hitCollider == null)
+        {
+            throw new Exception("ItemEntity: _hitCollider is null in OnRemovePhysics.");
+        }
+        
+        if (_rigidbody == null)
+        {
+            throw new Exception("ItemEntity: _rigidbody is null in OnRemovePhysics.");
+        }
+
         _hitCollider!.enabled = false;
         _rigidbody!.isKinematic = true;
     }
